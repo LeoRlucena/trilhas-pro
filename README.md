@@ -107,18 +107,6 @@ Os arquivos sao gravados por padrao em uma pasta `output` (ou na pasta escolhida
 - MP3: `nome_arquivo_{semitons}_normalizado.mp3`
 - Video: `nome_arquivo_{semitons}_video_normalizado.mp4`
 
-## Publicando no GitHub
-
-Se ainda nao publicou, na pasta do projeto rode:
-
-```powershell
-git add .
-git commit -m "Primeiro commit"
-git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/SEU_REPO.git
-git push -u origin main
-```
-
 ## Licenca
 
-Defina a licenca que preferir (por exemplo, MIT) antes de distribuir o projeto publicamente.
+Este projeto esta licenciado sob a Licenca MIT. Veja o arquivo `LICENSE` para mais detalhes.
